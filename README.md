@@ -31,3 +31,5 @@ Contains intentionally insecure code for testing purposes.
 - Trigger workflow test
 
 Testing AI remediation with updated scanner
+
+Testing Groq LLM integration
